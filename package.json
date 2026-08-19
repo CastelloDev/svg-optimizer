@@ -21,6 +21,6 @@
     "esm": "3.2.25",
     "fs": "0.0.1-security",
     "simple-svg-tools": "1.1.12",
-    "svgo": "1.3.0"
+    "svgo": "2.8.3"
   }
 }
